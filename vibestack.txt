@@ -1,0 +1,21 @@
+Вайбкод-стек для тестового задания Polza Agency
+=================================================
+
+IDE и редакторы:
+- PyCharm Professional (основной для Python)
+- VS Code (для быстрых правок)
+- Claude.ai (для генерации кода и автоматизации)
+
+AI-модели:
+- Claude 3.5 Sonnet (через OpenRouter API) — персонализация, генерация текстов
+- Ollama qwen2.5-coder (локально) — кодогенерация, автоматизация
+- ChatGPT 4o (через OpenAI API) — резервная модель
+
+Инструменты:
+- Python 3.10+ с библиотеками: requests, BeautifulSoup4, openai, python-dotenv
+- OpenRouter.ai — доступ к Claude API
+- Hunter.io — верификация email (50 бесплатных запросов)
+- Google Sheets — хранение баз данных
+
+Автор: Кирилл Пегашев
+GitHub: https://github.com/pegashevk4-rgb/personalization_script.py
