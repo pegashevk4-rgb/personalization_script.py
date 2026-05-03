@@ -1,3 +1,5 @@
 .env
+companies_personalized.csv
+russian_it_companies.csv
 __pycache__/
 .idea/
